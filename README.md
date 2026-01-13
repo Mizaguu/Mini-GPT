@@ -1,0 +1,1 @@
+Self-Attention Mechanism: This is the "brain" of the model. Unlike the LSTMs in your other notebooks that process words in a linear chain, the Self-Attention mechanism allows every character in a sequence to "look at" every other character to determine which are most relevant for predicting the next one.
